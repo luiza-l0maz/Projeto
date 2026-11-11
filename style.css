@@ -1,5 +1,8 @@
+*{
+    margin: 0;
+    padding: 0;
+}
 :root{  font-family: "Alice", serif;
-line-height: 150%;
 color: #573A37;
 }
 
@@ -7,6 +10,7 @@ body {
     background-image: url(Assets/pg.jpg);
     background-size: cover;
 }
+
 #page {
     box-sizing: border-box;
     width: 800px;
@@ -21,12 +25,29 @@ img {
 
 } 
 
+main{
+    padding: 24px;
+}
+
+section+ section{
+    margin-top: 24px;
+}
+
+#sobre p + p {margin-top: 12px;
+}
+
 h1{line-height: 140%;
     font-size: 40px;
+    margin-bottom: 4px;
 }
 h2{
     font-size: 24px;
 }
 h1, h2{
     color: #4b2e2e;
+    margin-bottom: 4px;
+     line-height: 150%;
+}
+
+ul{padding-left: 24px;
 }
